@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local data and exports
+*.local.json
+observations-export*.json
+observations-export*.csv
+
+# Build and coverage output
+dist/
+coverage/
+.cache/
